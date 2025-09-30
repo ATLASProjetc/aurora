@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AURORA - IA Inteligência da Atlas</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Tela inicial -->
+  <div class="container">
+    <div class="logo">
+      <img src="../img/image 5.png" alt="Aurora Logo">
+    </div>
+
+    <h1>AURORA</h1>
+    <p class="subtitulo">IA - Inteligência da Atlas</p>
+
+    <p class="termos">
+      Ao clicar em continuar, você se declara cliente e concorda <br>
+      com os <a href="#">Termos de Uso da AURORA</a>.
+    </p>
+
+    <button id="continuarBtn">Continuar</button>
+  </div>
+
+  <!-- Modal de escolha de perfis -->
+  <div class="modal" id="perfilModal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2>Membro Atlas</h2>
+      <p class="descricao">Para prosseguir, escolha um perfil de acesso Atlas</p>
+
+      <div class="perfil-lista">
+        <div class="perfil">
+          <div class="perfil-icon"><i class="fa-solid fa-user"></i></div>
+          <div class="perfil-info">
+            <p class="nome">Alex Mendes</p>
+            <p class="cargo">Diretoria</p>
+          </div>
+        </div>
+        <div class="perfil">
+          <div class="perfil-icon"><i class="fa-solid fa-user"></i></div>
+          <div class="perfil-info">
+            <p class="nome">Aline Santos</p>
+            <p class="cargo">Design</p>
+          </div>
+        </div>
+        <div class="perfil">
+          <div class="perfil-icon"><i class="fa-solid fa-user"></i></div>
+          <div class="perfil-info">
+            <p class="nome">Eduardo Bastos</p>
+            <p class="cargo">Diretoria</p>
+          </div>
+        </div>
+        <div class="perfil">
+          <div class="perfil-icon"><i class="fa-solid fa-user"></i></div>
+          <div class="perfil-info">
+            <p class="nome">Gabriel Smanioto</p>
+            <p class="cargo">Diretoria</p>
+          </div>
+        </div>
+      </div>
+
+      <button class="continuar">Continuar</button>
+    </div>
+  </div>
+
+  <!-- Tela de Carregamento -->
+  <div id="loadingScreen" class="loading-overlay">
+    <div class="loading-box">
+      <div class="loading-header">
+        <span>Membro Atlas</span>
+        <span class="loading-close">&times;</span>
+      </div>
+      <div class="loading-dots">
+        <span class="dot active"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Tela de Código de Acesso -->
+  <div id="senhaScreen" class="senha-overlay">
+    <div class="senha-content">
+      <h2>Código de Acesso</h2>
+      <img src="../img/App.png" alt="">
+      <p id="senhaMensagem">Olá, insira o código de acesso:</p>
+
+      <div class="codigo-inputs">
+        <input type="text" maxlength="1">
+        <input type="text" maxlength="1">
+        <input type="text" maxlength="1">
+        <input type="text" maxlength="1">
+        <input type="text" maxlength="1">
+        <input type="text" maxlength="1">
+      </div>
+
+      <button class="btn-senha">Continue</button>
+    </div>
+  </div>
+
+  <script src="../js/script.js"></script>
+</body>
+</html>
